@@ -347,50 +347,82 @@ graph LR
     style M fill:#FFB6C1
 ```
 
-## Project Files
+## Repository Structure
+
+```
+Adafruit_Metro_M4_GPT/
+├── README.md                    # This file
+├── LICENSE                      # MIT License
+├── CONTRIBUTING.md              # Contribution guidelines
+├── .gitignore                   # Git ignore rules
+├── examples/                    # Arduino example sketches
+│   ├── random-generation/       # TRNG and random number examples
+│   ├── signal-processing/       # FFT and signal analysis
+│   ├── security-crypto/         # Cryptographic operations
+│   ├── complexity-analysis/     # Kolmogorov complexity
+│   ├── statistical-models/      # Monte Carlo, HMM, etc.
+│   └── rtc/                     # Real-time clock examples
+└── docs/                        # Documentation and notes
+```
+
+## Examples by Category
 
 ### Random Number Generation
+**Location:** `examples/random-generation/`
+
 - `SAMD51_TRNG_Demo.ino` - Basic TRNG demonstration
 - `RandomCodeWordsGenerator.ino` - Generate random code words
 - `SeededRandomCodeWordsGenwHash.ino` - Seeded generator with hashing
 - `SeededRandomCodeWordsGeneratorWithInfo.ino` - Enhanced seeded generator
-
-### String Generators
 - `RandNum_Str_Pseudowrd.ino` - Combined number and string generation
 - `RanStringPseudwrdGen_MetroM4.ino` - Pseudoword generator
 - `RandSizeStrPseudoGen_M4.ino` - Variable-size string generator
 - `RandStrngPsudwrdGen_Metro4KolgComp.ino` - With Kolmogorov complexity
 - `CustRanNumPsudwordGen_MetroM4_Simple.ino` - Simplified custom generator
 - `RandPseudwrdGen_MetroM4_Simple.ino` - Basic pseudoword generator
-
-### Complexity Analysis
-- `TRNG_ChainRuleKolmogorovComplexity.ino` - Chain rule complexity estimation
-- `TRNG_Randomness_and_Complexity.ino` - Randomness testing suite
+- `Rand_Num_Char_String.ino` - Random number and character strings
 
 ### FFT & Signal Processing
+**Location:** `examples/signal-processing/`
+
 - `Metro_M4_FFT_simple.ino` - Basic FFT implementation
 - `Metro_M4_FFTrand.ino` - FFT on random data
 - `MetroM4_FFTBenchmarking.ino` - Performance benchmarking
 - `TRNG_FFT_AnalysisSLOW.ino` - Detailed FFT analysis
 
 ### Security & Communications
+**Location:** `examples/security-crypto/`
+
 - `Master_TRANSEC_Key_Exchange.ino` - Master device for key exchange
 - `Slave_TRANSEC_Key_Exchange.ino` - Slave device for key exchange
 - `FHSS_TRANSEC_SAMD51_SPI.ino` - Frequency hopping spread spectrum
 
+### Complexity Analysis
+**Location:** `examples/complexity-analysis/`
+
+- `TRNG_ChainRuleKolmogorovComplexity.ino` - Chain rule complexity estimation
+- `TRNG_Randomness_and_Complexity.ino` - Randomness testing suite
+
 ### Statistical Models
+**Location:** `examples/statistical-models/`
+
 - `MonteCarloIntegration_PiEstimation.ino` - Pi estimation using Monte Carlo
 - `HiddenMarkovModel_WeatherPrediction.ino` - Weather prediction model
 
 ### Real-Time Clock
+**Location:** `examples/rtc/`
+
 - `RTC_UserSet_SAMD51.ino` - User-configurable RTC
 
-### Documentation
+## Documentation
+**Location:** `docs/`
+
 - `SAMD51_Metro_Ideas.txt` - Comprehensive diagnostic program ideas
 - `GPT4_FFT_notes.txt` - FFT implementation notes
 - `FHSS_TRANSEC.txt` - TRANSEC protocol documentation
 - `SAMD51_Evader.txt` - Advanced concepts
 - `RTCZero_noSAMD51.txt` - RTC library compatibility notes
+- `RandSizeStrPseudoGen_M4.txt` - Random string generator notes
 
 ## Getting Started
 
@@ -409,8 +441,14 @@ graph LR
 2. Add Adafruit board support via Board Manager
 3. Select "Adafruit Metro M4" from Tools > Board menu
 4. Clone this repository
-5. Open any `.ino` file in Arduino IDE
-6. Upload to your Metro M4
+   ```bash
+   git clone https://github.com/danindiana/Adafruit_Metro_M4_GPT.git
+   ```
+5. Navigate to the appropriate example category in `examples/`
+6. Open any `.ino` file in Arduino IDE
+7. Upload to your Metro M4
+
+**Note:** Examples are organized by category. Browse the `examples/` folder to find sketches related to your area of interest.
 
 ### Quick Start Example
 ```cpp

@@ -1,0 +1,56 @@
+# Arduino build outputs
+*.hex
+*.elf
+*.bin
+*.map
+*.lss
+*.eep
+*.lst
+
+# Compiled Object files
+*.o
+*.obj
+*.a
+
+# Arduino IDE
+.build/
+.cache/
+build/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code Arduino extension
+.vscode/
+*.code-workspace
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python (if using any automation scripts)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node modules (if using any JS tools)
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Editor directories
+.idea/
+*.sublime-*
